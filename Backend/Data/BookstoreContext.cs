@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace Mission11_Harrison.Data;
+namespace Mission12_Harrison.Data;
 
 // BookstoreContext.cs — This is the "DbContext". Think of it as the bridge between
 // our C# code and the SQLite database. It inherits from DbContext (provided by

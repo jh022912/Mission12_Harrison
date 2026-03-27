@@ -1,4 +1,4 @@
-namespace Mission11_Harrison.Data;
+namespace Mission12_Harrison.Data;
 
 // Book.cs — This is a "model" class. It represents a single row in the Books table
 // of the SQLite database. Entity Framework Core uses this class to automatically

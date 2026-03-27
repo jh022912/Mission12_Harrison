@@ -2264,11 +2264,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jacobharrison/RiderProjects/Mission11_Harrison/Backend/Mission11_Harrison.csproj",
-      "projectName": "Mission11_Harrison",
-      "projectPath": "/Users/jacobharrison/RiderProjects/Mission11_Harrison/Backend/Mission11_Harrison.csproj",
+      "projectUniqueName": "/Users/jacobharrison/RiderProjects/Mission12_Harrison/Backend/Mission12_Harrison.csproj",
+      "projectName": "Mission12_Harrison",
+      "projectPath": "/Users/jacobharrison/RiderProjects/Mission12_Harrison/Backend/Mission12_Harrison.csproj",
       "packagesPath": "/Users/jacobharrison/.nuget/packages/",
-      "outputPath": "/Users/jacobharrison/RiderProjects/Mission11_Harrison/Backend/obj/",
+      "outputPath": "/Users/jacobharrison/RiderProjects/Mission12_Harrison/Backend/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/jacobharrison/.nuget/NuGet/NuGet.Config"
