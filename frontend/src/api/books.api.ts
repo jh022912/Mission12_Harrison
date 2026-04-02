@@ -4,7 +4,7 @@
 
 import type { Book } from '../types/Book';
 
-const API_URL = 'http://localhost:5158/api/Books';
+const API_URL = 'https://mission13bookbackend-hxgvbqh6egd8eyhg.westus2-01.azurewebsites.net/api/Books';
 
 // Fetch all books for the admin table (no pagination — show everything).
 export const fetchAllBooks = async (): Promise<Book[]> => {

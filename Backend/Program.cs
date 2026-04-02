@@ -29,7 +29,11 @@ builder.Services.AddDbContext<BookstoreContext>(options =>
 // Without this, the browser would block every fetch() call in our React app.
 builder.Services.AddCors(options =>
     options.AddPolicy("AllowReact", policy =>
-        policy.WithOrigins("http://localhost:3000") // Allow requests from the React dev server
+        policy.WithOrigins(
+                  "http://localhost:3000",
+                  "http://localhost:5173",
+                  "https://ashy-pond-021b9e11e.6.azurestaticapps.net"
+              ) // Allow requests from local dev and the deployed frontend
               .AllowAnyHeader()                     // Allow any request headers (e.g. Content-Type)
               .AllowAnyMethod()));                   // Allow GET, POST, PUT, DELETE, etc.
 

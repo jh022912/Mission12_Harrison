@@ -27,7 +27,7 @@ function CategoryFilter({ selectedCategories, onCategoryChange }: CategoryFilter
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const response = await fetch('http://localhost:5158/api/Books/categories');
+        const response = await fetch('https://mission13bookbackend-hxgvbqh6egd8eyhg.westus2-01.azurewebsites.net/api/Books/categories');
         const data: string[] = await response.json();
         setCategories(data);
       } catch (error) {

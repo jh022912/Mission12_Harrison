@@ -50,7 +50,7 @@ function BooksPage({
       .map((c) => `category=${encodeURIComponent(c)}`)
       .join('&');
 
-    const url = `http://localhost:5158/api/Books?pageNum=${pageNum}&pageSize=${pageSize}&sortBy=${sortOrder}${
+    const url = `https://mission13bookbackend-hxgvbqh6egd8eyhg.westus2-01.azurewebsites.net/api/Books?pageNum=${pageNum}&pageSize=${pageSize}&sortBy=${sortOrder}${
       selectedCategories.length ? `&${categoryParams}` : ''
     }`;
 
